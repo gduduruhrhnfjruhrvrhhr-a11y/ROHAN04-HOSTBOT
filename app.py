@@ -46,8 +46,8 @@ except ValueError:
     logger.error("OWNER_ID or ADMIN_ID must be valid integers!")
     raise
 
-YOUR_USERNAME = '@Hackerwibes9'
-UPDATE_CHANNEL = 'https://t.me/geniushackertools'
+YOUR_USERNAME = '@ROHAN12SK'
+UPDATE_CHANNEL = 'https://t.me/ROHAN0DJ'
 YOUTUBE_CHANNEL = 'https://youtube.com/@geniushacker29'
 CHANNEL_USERNAME = '@' + UPDATE_CHANNEL.rstrip('/').split('/')[-1]
 
@@ -303,7 +303,8 @@ def get_admin_panel_keyboard():
 
 def build_welcome_text(user_id: int, full_name: str) -> str:
     return f"""╔═══════════════════════╗
-    🚀 <b>GENIUS HOSTBOT</b> 🚀
+    🚀 <b>👑『⚡ 𝐑𝐎𝐇𝐀𝐍 𝟎𝟒 ⚡』
+BOT</b> 🚀
     ⚡ <i>Script Runner Bot</i>
 ╚═══════════════════════╝
 
